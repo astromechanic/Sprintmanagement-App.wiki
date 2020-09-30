@@ -14,3 +14,7 @@ Solutions:
 
 3. Sometimes, when I try to create new sprint assignment record, I get an error: 
 We can't save this record because the “New Sprint Assignment” process failed. Give your Salesforce admin these details. Probably Limit Exceeded or 0 recipients Error ID: 976906022-96370 (473234571)
+
+Solution: every employee record should contain a value in the email field.
+Source:
+https://help.salesforce.com/articleView?id=000320056&language=en_US&type=1&mode=1
