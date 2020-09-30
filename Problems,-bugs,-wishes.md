@@ -5,7 +5,12 @@ Solutions:
 * leave it as is and hope that no one would do such changes if the sprint is finished.
 * configure the field `Sprint__c` on the `Ticket__c` object in such a way that a user is not allowed to reparent the ticket.
 
+***
+
 2. I want to automate the sprint assignment as follows. When I create a ticket, I fill in the form and fields: Ticket Name, Sprint, Assigned to. I want to create a ticket record and at the same time automatically get a sprint assignment record.
+
+
+***
 
 3. Sometimes, when I try to create new sprint assignment record, I get an error: 
 We can't save this record because the “New Sprint Assignment” process failed. Give your Salesforce admin these details. Probably Limit Exceeded or 0 recipients Error ID: 976906022-96370 (473234571)
