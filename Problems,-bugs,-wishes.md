@@ -1,0 +1,8 @@
+1. Not possible to change the sprint in the ticket record if the sprint is finished. 
+
+Solutions: 
+
+* leave it as is and hope that no one would do such changes if the sprint is finished.
+* configure the field `Sprint__c` on the `Ticket__c` object in such a way that a user is not allowed to reparent the ticket.
+
+2. I want to automate the sprint assignment as follows. When I create a ticket, I fill in the form and fields: Ticket Name, Sprint, Assigned to. I want to create a ticket record and at the same time automatically get a sprint assignment record.
