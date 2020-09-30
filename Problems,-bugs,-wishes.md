@@ -25,4 +25,5 @@ https://help.salesforce.com/articleView?id=000320056&language=en_US&type=1&mode=
 
 2. When I create a Timesheet Item record for a new ticket (Ticket Status = new), I want the status to change automatically to "Development".
 
+3. Basically, I want the Sprint Status and Ticket Status to change automatically as much as possible.
 
