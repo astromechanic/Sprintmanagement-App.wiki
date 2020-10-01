@@ -1,4 +1,4 @@
-# Problems & bugs
+## Problems & bugs
 
 1. Not possible to change the sprint in the ticket record if the sprint is finished. 
 
@@ -19,7 +19,7 @@ https://help.salesforce.com/articleView?id=000320056&language=en_US&type=1&mode=
 
 ***
 
-# 🌟 Wishes
+## 🌟 Wishes 🌟
 
 1. I want to automate the sprint assignment as follows. When I create a ticket, I fill in the form and fields: Ticket Name, Sprint, Assigned to. I want to create a ticket record and at the same time automatically get a sprint assignment record.
 
