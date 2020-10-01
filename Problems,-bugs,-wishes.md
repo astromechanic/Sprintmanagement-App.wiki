@@ -27,3 +27,5 @@ https://help.salesforce.com/articleView?id=000320056&language=en_US&type=1&mode=
 
 3. Basically, I want the Sprint Status and Ticket Status to change automatically as much as possible.
 
+4. When creating a ticket, I want to choose only employees that are assigned to the sprint. 
+
