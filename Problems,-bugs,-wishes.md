@@ -4,7 +4,7 @@
 
 > Solutions: 
 > * leave it as is and hope that no one would do such changes if the sprint is finished.
-> * configure the field `Sprint__c` on the `Ticket__c` object in such a way that a user is not allowed to reparent the ticket. — done ✅
+> * configure the field `Sprint__c` on the `Ticket__c` object in such a way that a user is not allowed to reparent the ticket. — done ✅ That also prevents the following problem: an employee gets an email when he or she was assigned to a sprint but doesn't get it when the sprint was changed in the ticket record.
 
 
 2. Sometimes, when I try to create new sprint assignment record, I get an error: 
